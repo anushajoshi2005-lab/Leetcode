@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0062-unique-paths) |
 ## Stack
 |  |
 | ------- |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0062-unique-paths) |
 | [0258-add-digits](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0258-add-digits) |
 ## Simulation
 |  |
@@ -94,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2596-check-knight-tour-configuration](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/2596-check-knight-tour-configuration) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
