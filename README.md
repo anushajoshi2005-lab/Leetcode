@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0064-minimum-path-sum](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0238-product-of-array-except-self](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0704-binary-search) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0064-minimum-path-sum) |
 ## Stack
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0064-minimum-path-sum) |
 | [0867-transpose-matrix](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/1572-matrix-diagonal-sum) |
