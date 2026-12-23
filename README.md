@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0225-implement-stack-using-queues](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Monotonic Stack
 |  |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/0796-rotate-string) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/anushajoshi2005-lab/Leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Sorting
 |  |
